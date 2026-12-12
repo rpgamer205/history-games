@@ -1,0 +1,21 @@
+HISTÓRY GAMES — PORTAL COM DOIS JOGOS
+
+O portal contém dois jogos HTML integrados:
+- A Sombra da República: games/a-sombra-da-republica/index.html
+- Correntes Invisíveis 3D: games/correntes-invisiveis/index.html
+
+COMO TESTAR
+1. Extraia o ZIP.
+2. Para uma visualização simples, abra index.html no navegador.
+3. Os jogos abrem dentro da página e também podem ser abertos em uma nova aba.
+
+PUBLICAÇÃO
+Envie a pasta inteira para uma hospedagem de site estático, preservando a estrutura de pastas. Para melhor compatibilidade, publique por HTTPS. Alguns navegadores podem limitar recursos quando arquivos HTML são abertos diretamente pelo sistema de arquivos.
+
+DOWNLOAD DOS JOGOS
+Os botões de download entregam os arquivos HTML individuais. Eles são jogos em HTML; ainda não há versões executáveis para Windows (.exe).
+
+PERSONALIZAÇÃO
+- index.html: conteúdo e apresentação do portal.
+- styles.css: aparência visual.
+- script.js: cadastro e abertura dos jogos.
