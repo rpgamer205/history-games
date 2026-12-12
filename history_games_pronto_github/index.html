@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Históry Games — jogos independentes gratuitos.">
+  <title>Históry Games | Jogos independentes</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Históry Games - início">
+      <span class="brand-mark">H<span>G</span></span>
+      <span class="brand-name">HISTÓRY <b>GAMES</b><small>INDEPENDENT GAME STUDIO</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">☰</button>
+    <nav id="mainNav">
+      <a class="active" href="#inicio">Início</a>
+      <a href="#jogos">Jogos</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="header-cta" href="#jogos">Explorar jogos <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-grid"></div>
+      <div class="hero-copy">
+        <div class="eyebrow"><i></i> ESTÚDIO INDEPENDENTE • JOGOS GRATUITOS</div>
+        <h1>Histórias que<br>se tornam <em>jogos.</em></h1>
+        <p>Explore experiências independentes, descubra novos mundos e conheça projetos criados com criatividade.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#jogos">Explorar biblioteca <span>→</span></a>
+          <a class="text-link" href="#sobre">Conheça o estúdio <span>↗</span></a>
+        </div>
+        <div class="hero-meta"><span class="pulse"></span> PROJETOS INDEPENDENTES <b>•</b> ACESSO GRATUITO</div>
+      </div>
+      <div class="hero-art" aria-label="Arte abstrata tecnológica decorativa">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="core"><span>HG</span></div>
+        <div class="floating-tag tag-top">PLAYER_01 <b>ONLINE</b></div>
+        <div class="floating-tag tag-bottom">INDEPENDENT<br><b>GAME STUDIO</b></div>
+        <div class="art-cross cross-one">+</div><div class="art-cross cross-two">+</div>
+      </div>
+      <div class="hero-index"><span>01</span> / 04</div>
+    </section>
+
+    <section class="section games-section" id="jogos">
+      <div class="section-heading">
+        <div><div class="eyebrow"><i></i> NOSSA BIBLIOTECA</div><h2>Jogos em <em>destaque.</em></h2></div>
+        <p>Projetos autorais para jogar e explorar.<br>Todos gratuitos.</p>
+      </div>
+      <div class="filter-row">
+        <span class="filter-label">FILTRAR POR</span>
+        <button class="filter active" data-filter="todos">Todos <span>02</span></button>
+        <button class="filter" data-filter="disponivel">Disponíveis</button>
+        <button class="filter" data-filter="desenvolvimento">Em desenvolvimento</button>
+      </div>
+      <div class="game-grid" id="gameGrid">
+        <article class="game-card" data-status="disponivel">
+          <button class="game-cover cover-one" data-open="sombra" aria-label="Abrir A Sombra da República">
+            <span class="cover-label">HG ORIGINAL • RPG 16-BIT</span><span class="cover-symbol">01</span><span class="cover-bottom">A SOMBRA DA REPÚBLICA ↗</span>
+          </button>
+          <div class="game-info"><div><span class="game-category">RPG HISTÓRICO • PIXEL ART</span><h3>A Sombra da República</h3></div><span class="status status-live">Disponível</span></div>
+          <p>Uma aventura em estilo RPG 16-bit ambientada nos conflitos da Primeira República brasileira. Explore cenários, converse com personagens e avance pela narrativa.</p>
+          <button class="card-link" data-open="sombra">Jogar agora <span>→</span></button>
+        </article>
+        <article class="game-card" data-status="disponivel">
+          <button class="game-cover cover-two" data-open="correntes" aria-label="Abrir Correntes Invisíveis 3D">
+            <span class="cover-label">HG ORIGINAL • EXPERIÊNCIA 3D</span><span class="cover-symbol">02</span><span class="cover-bottom">CORRENTES INVISÍVEIS ↗</span>
+          </button>
+          <div class="game-info"><div><span class="game-category">JOGO HISTÓRICO • 3D</span><h3>Correntes Invisíveis 3D</h3></div><span class="status status-live">Disponível</span></div>
+          <p>Uma experiência interativa sobre a escravidão e o pós-abolição, com cenários tridimensionais, diálogos e escolhas narrativas.</p>
+          <button class="card-link" data-open="correntes">Jogar agora <span>→</span></button>
+        </article>
+      </div>
+      <div class="library-note"><span class="note-icon">＋</span><span><b>Seu próximo jogo começa aqui.</b><small>Novos projetos poderão ser adicionados à biblioteca conforme forem lançados.</small></span></div>
+    </section>
+
+    <section class="feature-band">
+      <div class="feature-mark">HG<span>®</span></div>
+      <div><div class="eyebrow"><i></i> FEITO DE FORMA INDEPENDENTE</div><h2>Ideias próprias.<br><em>Experiências únicas.</em></h2></div>
+      <p>Um espaço dedicado à criação e publicação de jogos independentes. Acompanhe os projetos e experimente cada lançamento.</p>
+    </section>
+
+    <section class="section about-section" id="sobre">
+      <div class="about-copy"><div class="eyebrow"><i></i> SOBRE O ESTÚDIO</div><h2>Por trás de cada jogo,<br>uma nova <em>história.</em></h2></div>
+      <div class="about-text"><p>O Históry Games é um projeto independente dedicado ao desenvolvimento e à publicação de jogos autorais.</p><p>Este portal reúne os projetos em um só lugar, permitindo que jogadores conheçam as novidades e tenham acesso gratuito aos jogos.</p><span class="about-signature">HISTÓRY GAMES <b>—</b> INDEPENDENT GAME STUDIO</span></div>
+    </section>
+  </main>
+
+  <footer id="contato">
+    <a class="brand footer-brand" href="#inicio"><span class="brand-mark">H<span>G</span></span><span class="brand-name">HISTÓRY <b>GAMES</b><small>INDEPENDENT GAME STUDIO</small></span></a>
+    <div class="footer-center">JOGOS INDEPENDENTES. ACESSO GRATUITO.</div>
+    <a class="footer-top" href="#inicio">VOLTAR AO TOPO ↑</a>
+    <div class="copyright">© <span id="year"></span> HISTÓRY GAMES. TODOS OS DIREITOS RESERVADOS.</div>
+  </footer>
+
+  <dialog id="gameDialog" class="game-dialog">
+    <button class="dialog-close" id="dialogClose" aria-label="Fechar">×</button>
+    <div class="dialog-kicker">HISTÓRY GAMES / BIBLIOTECA</div>
+    <h2 id="dialogTitle">Projeto 01</h2>
+    <p id="dialogDescription">Detalhes do jogo.</p>
+    <div id="playArea" class="play-area">
+      <div class="play-placeholder"><span class="play-icon">▶</span><b>ÁREA DE JOGO</b><small>Escolha um jogo da biblioteca para começar a jogar.</small></div>
+    </div>
+    <div class="dialog-actions">
+      <a class="button button-primary" id="playButton" href="#" target="_blank" rel="noopener">Jogar no navegador ↗</a>
+      <a class="button button-outline" id="downloadButton" href="#" download>Baixar para Windows ↓</a>
+    </div>
+    <p class="dialog-hint">Os jogos estão disponíveis em HTML e podem ser executados no navegador ou baixados.</p>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
